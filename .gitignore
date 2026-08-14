@@ -1,0 +1,27 @@
+# Python / 后端
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# SQLite 数据库文件（运行时生成）
+backend/notes.db
+*.db-journal
+
+# Node / 前端
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# 构建缓存
+frontend/tsconfig.tsbuildinfo
+
+# 编辑器 / 系统
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
